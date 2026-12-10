@@ -1,0 +1,35 @@
+# R environment
+renv/library/
+renv/staging/
+renv/local/
+renv/cellar/
+renv/sandbox/
+.Rproj.user/
+.Rhistory
+.RData
+*.RData
+__pycache__/
+
+# Not for release: identified panels (Dataverse 2.0 and 3.0, with LSMS enumeration-area
+# coordinates and admin codes), the 2023 update, audit working files and drafts (package_excludes.txt)
+/_not_for_release/
+/_local/
+/logs/
+
+# Raw World Bank LSMS-ISA files: may not be redistributed (download step, Code/00_check_lsms_downloads.R)
+/Data/raw/lsms/
+
+# Global Data Lab files: its terms of use do not allow passing them on (download step,
+# Code/00_check_gdl_downloads.R); the manifest Data/raw/gdl_manifest.csv ships
+/Data/raw/gdl/*.csv
+
+# Run folders written by run_all.R; of Data/processed/ only the corrected panel ships
+/Data/processed/*
+!/Data/processed/panels_updated/
+
+# Stray graphics device output
+Rplots.pdf
+
+# OS / editor
+.DS_Store
+*~

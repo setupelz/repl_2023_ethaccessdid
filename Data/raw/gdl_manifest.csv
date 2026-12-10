@@ -1,0 +1,14 @@
+file,bytes,md5
+educ.csv,663,6a323d5abcb073d528b20fab7d60e81b
+elec.csv,663,4236044bed86d019df3fab1454cc568c
+emp_agg_men.csv,663,e1ea4aff9d6f7fff808b0936585c51ec
+emp_agg_wmn.csv,663,483f7394ddb7e7e6a83f1d29a11157a5
+emp_lownf_men.csv,663,be17a55a46a4a88864ef1eec52855dec
+emp_lownf_wmn.csv,663,f59859b072b5fdef36e9d963e298a958
+emp_uppnf_men.csv,663,477b8421bfce6933f316c2223f751c3c
+emp_uppnf_wmn.csv,663,e51f6e7ec2e69f9146ccc7b089067db3
+fert.csv,663,827a2d3a6203eb455e0b8227fc5e322e
+iwi.csv,663,b1eb67c5f41da2b1ef045720b83af377
+patr.csv,673,270a8d00adf2b377984009006aeb3a0e
+pop.csv,644,9539977d1926193944ad5d3ae2a1075f
+urb.csv,293,c76fa8db01075e646c23cbd8af185cb9

@@ -1,0 +1,7 @@
+# The two panel build scripts that start from the raw LSMS files load their packages with pacman
+# (srvyr and WDI are not in renv.lock; README); keep them and local material out of renv's dependency scan.
+Code/panel_build/01_prepare_ethiopia_panel.R
+Code/panel_build/02_prepare_nigeria_panel.R
+_local/
+_not_for_release/
+Data/

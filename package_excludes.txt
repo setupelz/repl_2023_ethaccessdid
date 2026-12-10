@@ -1,0 +1,15 @@
+# Files that never go into the public repository (root-anchored).
+# Panels as deposited on Dataverse (versions 1.0 to 3.0), with LSMS enumeration-area
+# coordinates and admin codes, and the identified corrected panel. The de-identified copies in
+# Data/raw/panels/ and Data/processed/panels_updated/ ship.
+/_local/panels_identified/
+/_local/v1_2022-09/
+/_local/provenance/
+# The 2023 update (Dataverse 3.0 code, panels and outputs), audit working files and logs.
+/_local/
+# Raw World Bank LSMS-ISA files (not redistributable), if downloaded.
+/Data/raw/lsms/
+# Global Data Lab files (its terms do not allow passing them on), if downloaded.
+/Data/raw/gdl/*.csv
+# Drafts.
+/_not_for_release/

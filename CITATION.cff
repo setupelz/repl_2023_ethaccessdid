@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this replication archive, please cite the article below."
+title: "Replication archive for: Short-run effects of grid electricity access on rural non-farm entrepreneurship and employment in Ethiopia and Nigeria"
+authors:
+  - family-names: Pelz
+    given-names: Setu
+  - family-names: Pachauri
+    given-names: Shonali
+  - family-names: Falchetta
+    given-names: Giacomo
+license: MIT
+identifiers:
+  - type: doi
+    value: 10.7910/DVN/9ZLPFR
+    description: "Replication data and code, Harvard Dataverse (version 2.0 is the published article)"
+  - type: doi
+    value: 10.17605/OSF.IO/TMHGK
+    description: "2023 update of the analysis, OSF"
+preferred-citation:
+  type: article
+  title: "Short-run effects of grid electricity access on rural non-farm entrepreneurship and employment in Ethiopia and Nigeria"
+  authors:
+  - family-names: Pelz
+    given-names: Setu
+  - family-names: Pachauri
+    given-names: Shonali
+  - family-names: Falchetta
+    given-names: Giacomo
+  journal: "World Development Perspectives"
+  volume: 29
+  start: 100473
+  year: 2023
+  doi: 10.1016/j.wdp.2022.100473

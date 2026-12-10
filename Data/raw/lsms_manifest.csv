@@ -1,0 +1,49 @@
+path,catalog_id,reference_id,get_microdata_url,bytes_2022,md5_2022,bytes_current,md5_current
+Ethiopia/eth2011/Pub_ETH_HouseholdGeovariables_Y1.dta,2053,ETH_2011_ERSS_v03_M,https://microdata.worldbank.org/index.php/catalog/2053/get-microdata,582668,087de4de46cbeb7c79fe383b57f5305e,582668,087de4de46cbeb7c79fe383b57f5305e
+Ethiopia/eth2011/sect10_hh_w1.dta,2053,ETH_2011_ERSS_v03_M,https://microdata.worldbank.org/index.php/catalog/2053/get-microdata,10700555,96fb476bbfe32ed3e4a1a4ff907c820a,10700555,96fb476bbfe32ed3e4a1a4ff907c820a
+Ethiopia/eth2011/sect11b_hh_w1.dta,2053,ETH_2011_ERSS_v03_M,https://microdata.worldbank.org/index.php/catalog/2053/get-microdata,166494,ce4c8760cb8e19571c10584b06151cf9,166494,ce4c8760cb8e19571c10584b06151cf9
+Ethiopia/eth2011/sect1_hh_w1.dta,2053,ETH_2011_ERSS_v03_M,https://microdata.worldbank.org/index.php/catalog/2053/get-microdata,1558196,e1d2cf19a74aed28b24417f4d85694d6,1558196,e1d2cf19a74aed28b24417f4d85694d6
+Ethiopia/eth2011/sect2_hh_w1.dta,2053,ETH_2011_ERSS_v03_M,https://microdata.worldbank.org/index.php/catalog/2053/get-microdata,1557460,66a4c6d9ab8488ea32c89d480a5ecd9e,1557460,66a4c6d9ab8488ea32c89d480a5ecd9e
+Ethiopia/eth2011/sect4_hh_w1.dta,2053,ETH_2011_ERSS_v03_M,https://microdata.worldbank.org/index.php/catalog/2053/get-microdata,2387903,09f70987ff114bd427c2d570bde3612d,2387903,09f70987ff114bd427c2d570bde3612d
+Ethiopia/eth2011/sect9_hh_w1.dta,2053,ETH_2011_ERSS_v03_M,https://microdata.worldbank.org/index.php/catalog/2053/get-microdata,272383,1fdb5d9ad96045aacf1724bfaed2d2a3,272383,1fdb5d9ad96045aacf1724bfaed2d2a3
+Ethiopia/eth2011/sect_cover_hh_w1.dta,2053,ETH_2011_ERSS_v03_M,https://microdata.worldbank.org/index.php/catalog/2053/get-microdata,630196,235cf3234c39c4a3d6d27ceb48614c53,630196,235cf3234c39c4a3d6d27ceb48614c53
+Ethiopia/eth2013/Pub_ETH_HouseholdGeovars_Y2.dta,2247,ETH_2013_ESS_v04_M,https://microdata.worldbank.org/index.php/catalog/2247/get-microdata,1005179,e42d3ff0a7c365c06c4454c95cfeae78,1005179,e42d3ff0a7c365c06c4454c95cfeae78
+Ethiopia/eth2013/sect10_hh_w2.dta,2247,ETH_2013_ESS_v04_M,https://microdata.worldbank.org/index.php/catalog/2247/get-microdata,22106371,eb55b3ac802f3ea55b60391ccb6512e5,22106371,eb55b3ac802f3ea55b60391ccb6512e5
+Ethiopia/eth2013/sect11b_hh_w2.dta,2247,ETH_2013_ESS_v04_M,https://microdata.worldbank.org/index.php/catalog/2247/get-microdata,628386,1b59d3904384bbc67941f6106a572cc6,628386,1b59d3904384bbc67941f6106a572cc6
+Ethiopia/eth2013/sect1_hh_w2.dta,2247,ETH_2013_ESS_v04_M,https://microdata.worldbank.org/index.php/catalog/2247/get-microdata,5960064,57e8ca91f74c48bf21ed4116d2bf789f,5960064,57e8ca91f74c48bf21ed4116d2bf789f
+Ethiopia/eth2013/sect2_hh_w2.dta,2247,ETH_2013_ESS_v04_M,https://microdata.worldbank.org/index.php/catalog/2247/get-microdata,3937101,675cc3517931b33cc74e58d4d83087c5,3937101,675cc3517931b33cc74e58d4d83087c5
+Ethiopia/eth2013/sect4_hh_w2.dta,2247,ETH_2013_ESS_v04_M,https://microdata.worldbank.org/index.php/catalog/2247/get-microdata,5105990,6bc0255ca59e6b429a0a3065f7b89768,5105990,6bc0255ca59e6b429a0a3065f7b89768
+Ethiopia/eth2013/sect9_hh_w2.dta,2247,ETH_2013_ESS_v04_M,https://microdata.worldbank.org/index.php/catalog/2247/get-microdata,640154,cae6f2753270b1b1d51c7c4e18033522,640154,cae6f2753270b1b1d51c7c4e18033522
+Ethiopia/eth2013/sect_cover_hh_w2.dta,2247,ETH_2013_ESS_v04_M,https://microdata.worldbank.org/index.php/catalog/2247/get-microdata,2110723,e0372cdca583e8fe8b4421af3dc607b3,2110723,e0372cdca583e8fe8b4421af3dc607b3
+Ethiopia/eth2015/Geovariables/ETH_HouseholdGeovars_y3.dta,2783,ETH_2015_ESS_v03_M,https://microdata.worldbank.org/index.php/catalog/2783/get-microdata,663122,6a94f43408f77840a4ac64d06e419af7,664690,3431c0bce4d93ad08d25258614668bc8
+Ethiopia/eth2015/Household/sect10_hh_w3.dta,2783,ETH_2015_ESS_v03_M,https://microdata.worldbank.org/index.php/catalog/2783/get-microdata,18383765,9e79ba4efb21e3699664a6629d199faa,18385128,4361ac3111dcf79df0716cdddee38af8
+Ethiopia/eth2015/Household/sect11b_hh_w3.dta,2783,ETH_2015_ESS_v03_M,https://microdata.worldbank.org/index.php/catalog/2783/get-microdata,1051462,f5e2567b17c0873e9368a52b71022045,1055080,578379faa8382614b8beae84ac8ac132
+Ethiopia/eth2015/Household/sect1_hh_w3.dta,2783,ETH_2015_ESS_v03_M,https://microdata.worldbank.org/index.php/catalog/2783/get-microdata,5338755,95f6310c0c87d80b2c7468970bb097ab,5342297,fc34e6ac3b5745aec35c4d80ff547950
+Ethiopia/eth2015/Household/sect2_hh_w3.dta,2783,ETH_2015_ESS_v03_M,https://microdata.worldbank.org/index.php/catalog/2783/get-microdata,4245470,bdabc1393ca9a42ce46b6b6f0dda5693,4247908,d3358387f7564b811eaf20c38d230885
+Ethiopia/eth2015/Household/sect4_hh_w3.dta,2783,ETH_2015_ESS_v03_M,https://microdata.worldbank.org/index.php/catalog/2783/get-microdata,5748038,39b1f485239b7e77c3da23f4f38bd272,5751626,70dc33b08549ec757c7f459c97792c85
+Ethiopia/eth2015/Household/sect9_hh_w3.dta,2783,ETH_2015_ESS_v03_M,https://microdata.worldbank.org/index.php/catalog/2783/get-microdata,569451,2387661950d5b521d8aecd92c8043e82,572289,46b65bd297d19d1b8436e8c0a050fe4b
+Ethiopia/eth2015/Household/sect_cover_hh_w3.dta,2783,ETH_2015_ESS_v03_M,https://microdata.worldbank.org/index.php/catalog/2783/get-microdata,1972010,b90dd54ddb931f0907c86340ad960cbc,1977382,46c9ce798267ce1d169ea2bbb8893776
+Nigeria/2010/Geodata/NGA_HouseholdGeovariables_Y1.dta,1002,NGA_2010_GHSP-W1_v03_M,https://microdata.worldbank.org/index.php/catalog/1002/get-microdata,748847,,,
+Nigeria/2010/Post Harvest Wave 1/Household/sect1_harvestw1.dta,1002,NGA_2010_GHSP-W1_v03_M,https://microdata.worldbank.org/index.php/catalog/1002/get-microdata,6323088,,,
+Nigeria/2010/Post Harvest Wave 1/Household/sect3a_harvestw1.dta,1002,NGA_2010_GHSP-W1_v03_M,https://microdata.worldbank.org/index.php/catalog/1002/get-microdata,5477755,,,
+Nigeria/2010/Post Harvest Wave 1/Household/sect7_harvestw1.dta,1002,NGA_2010_GHSP-W1_v03_M,https://microdata.worldbank.org/index.php/catalog/1002/get-microdata,2227897,,,
+Nigeria/2010/Post Harvest Wave 1/Household/sect8_harvestw1.dta,1002,NGA_2010_GHSP-W1_v03_M,https://microdata.worldbank.org/index.php/catalog/1002/get-microdata,1415289,,,
+Nigeria/2010/Post Harvest Wave 1/Household/sect9_harvestw1.dta,1002,NGA_2010_GHSP-W1_v03_M,https://microdata.worldbank.org/index.php/catalog/1002/get-microdata,1130895,,,
+Nigeria/2010/Post Planting Wave 1/Household/sect2_plantingw1.dta,1002,NGA_2010_GHSP-W1_v03_M,https://microdata.worldbank.org/index.php/catalog/1002/get-microdata,1725788,,,
+Nigeria/2010/Post harvest Wave 1/Household/secta_harvestw1.dta,1002,NGA_2010_GHSP-W1_v03_M,https://microdata.worldbank.org/index.php/catalog/1002/get-microdata,303973,ddb069665902e69e53749d6f494410c9,,
+Nigeria/2012/Geodata Wave 2/NGA_HouseholdGeovars_Y2.dta,1952,NGA_2012_GHSP-W2_v02_M,https://microdata.worldbank.org/index.php/catalog/1952/get-microdata,792832,,,
+Nigeria/2012/Post Harvest Wave 2/Household/sect1_harvestw2.dta,1952,NGA_2012_GHSP-W2_v02_M,https://microdata.worldbank.org/index.php/catalog/1952/get-microdata,6532822,,,
+Nigeria/2012/Post Harvest Wave 2/Household/sect3a_harvestw2.dta,1952,NGA_2012_GHSP-W2_v02_M,https://microdata.worldbank.org/index.php/catalog/1952/get-microdata,7892626,,,
+Nigeria/2012/Post Harvest Wave 2/Household/sect7_harvestw2.dta,1952,NGA_2012_GHSP-W2_v02_M,https://microdata.worldbank.org/index.php/catalog/1952/get-microdata,13299714,,,
+Nigeria/2012/Post Harvest Wave 2/Household/sect8_harvestw2.dta,1952,NGA_2012_GHSP-W2_v02_M,https://microdata.worldbank.org/index.php/catalog/1952/get-microdata,1141115,,,
+Nigeria/2012/Post Harvest Wave 2/Household/sect9_harvestw2.dta,1952,NGA_2012_GHSP-W2_v02_M,https://microdata.worldbank.org/index.php/catalog/1952/get-microdata,1561859,,,
+Nigeria/2012/Post Planting Wave 2/Household/sect2_plantingw2.dta,1952,NGA_2012_GHSP-W2_v02_M,https://microdata.worldbank.org/index.php/catalog/1952/get-microdata,5132132,,,
+Nigeria/2012/Post harvest Wave 2/Household/secta_harvestw2.dta,1952,NGA_2012_GHSP-W2_v02_M,https://microdata.worldbank.org/index.php/catalog/1952/get-microdata,355524,7cdcab4ee49a6b83647d0b81587b25ce,,
+Nigeria/2015/NGA_HouseholdGeovars_Y3.dta,2734,NGA_2015_GHSP-W3_v02_M,https://microdata.worldbank.org/index.php/catalog/2734/get-microdata,754769,,,
+Nigeria/2015/sect11_plantingw3.dta,2734,NGA_2015_GHSP-W3_v02_M,https://microdata.worldbank.org/index.php/catalog/2734/get-microdata,1885648,,,
+Nigeria/2015/sect1_harvestw3.dta,2734,NGA_2015_GHSP-W3_v02_M,https://microdata.worldbank.org/index.php/catalog/2734/get-microdata,11232337,,,
+Nigeria/2015/sect2_harvestw3.dta,2734,NGA_2015_GHSP-W3_v02_M,https://microdata.worldbank.org/index.php/catalog/2734/get-microdata,6312707,,,
+Nigeria/2015/sect3_harvestw3.dta,2734,NGA_2015_GHSP-W3_v02_M,https://microdata.worldbank.org/index.php/catalog/2734/get-microdata,9856108,,,
+Nigeria/2015/sect5_plantingw3.dta,2734,NGA_2015_GHSP-W3_v02_M,https://microdata.worldbank.org/index.php/catalog/2734/get-microdata,15645162,,,
+Nigeria/2015/sect9_harvestw3.dta,2734,NGA_2015_GHSP-W3_v02_M,https://microdata.worldbank.org/index.php/catalog/2734/get-microdata,3054131,,,
+Nigeria/2015/sectaa_harvestw3.dta,2734,NGA_2015_GHSP-W3_v02_M,https://microdata.worldbank.org/index.php/catalog/2734/get-microdata,485243,e593c377cb0efb50d9ee9249feae767f,,
