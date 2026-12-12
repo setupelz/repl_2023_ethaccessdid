@@ -1,8 +1,12 @@
 # Short-run effects of grid electricity access on rural non-farm entrepreneurship and employment in Ethiopia and Nigeria
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126848.svg)](https://doi.org/10.5281/zenodo.25126848)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25126848 (all versions).
+
 Replication archive for Pelz, S., Pachauri, S. and Falchetta, G. (2023). Short-run effects of grid electricity access on rural non-farm entrepreneurship and employment in Ethiopia and Nigeria. *World Development Perspectives* 29, 100473. https://doi.org/10.1016/j.wdp.2022.100473
 
-Replication deposit: Harvard Dataverse, https://doi.org/10.7910/DVN/9ZLPFR (CC0 1.0), version 2.0. How to cite: `CITATION.cff`. Replication notes: `REPLICATION.md`.
+Replication deposit: Harvard Dataverse, https://doi.org/10.7910/DVN/9ZLPFR (CC0 1.0). The article used version 2.0; version 4.0 holds its panels, de-identified, in folder `article_2022`, and the earlier versions were withdrawn in December 2026. How to cite: `CITATION.cff`. Replication notes: `REPLICATION.md`.
 
 ## What this archive regenerates
 
@@ -13,7 +17,7 @@ item 1). Every output in `Manuscript/` is named after the article's table or fig
 correction changes an output, both versions are kept, as `<name>_as_published` and
 `<name>_updated`: Table 4(c), Fig. 3 and SI Fig. A7, and the Ethiopia ATT estimates behind Fig. 3.
 
-The current Dataverse version 3.0 (Oct 2023) holds the 2023 update of the analysis
+Dataverse version 3.0 (Oct 2023) held the 2023 update of the analysis
 (https://doi.org/10.17605/OSF.IO/TMHGK), a re-specified analysis that is not the article. It is
 not part of this archive.
 
@@ -97,7 +101,7 @@ Not run by `run_all.R`:
 | `Data/processed/panels_updated/ethiopia_hhpanel.rds` | Version 2.0 Ethiopia panel with corrected employment counts (`Code/panel_build/03_correct_ethiopia_employment.R`), de-identified | this archive | as above | yes |
 | Raw survey files, 48 `.dta` (`Data/raw/lsms_manifest.csv`), into `Data/raw/lsms/`: Ethiopia Rural Socioeconomic Survey 2011-12, Socioeconomic Survey 2013-14 and 2015-16; Nigeria General Household Survey-Panel 2010-11, 2012-13, 2015-16 | World Bank Microdata Library (LSMS-ISA), catalog 2053, 2247, 2783, 1002, 1952, 2734 | ETH_2011_ERSS_v03_M, ETH_2013_ESS_v04_M, ETH_2015_ESS_v03_M, NGA_2010_GHSP-W1_v03_M, NGA_2012_GHSP-W2_v02_M, NGA_2015_GHSP-W3_v02_M (see Data access) | World Bank Microdata Library terms of use: no redistribution; citation as below | no (download) |
 | `Data/raw/gdl/*.csv` (13 indicators, `Data/raw/gdl_manifest.csv`), into `Data/raw/gdl/` | Global Data Lab, Area Database, version 4.0, https://globaldatalab.org/areadata/archive/, retrieved 19 April 2022 | version 4.0 (15 Feb 2021); md5s in `Data/raw/gdl_manifest.csv` | Global Data Lab terms of use (https://globaldatalab.org): non-commercial use, no passing on to other parties, cite Global Data Lab with the data version | no (download) |
-| Panels as deposited (with coordinates), versions 2.0 and 3.0 | Harvard Dataverse | doi:10.7910/DVN/9ZLPFR | CC0 1.0 | no (needed only by `Code/panel_build/`) |
+| Panels as deposited (with coordinates), versions 2.0 and 3.0 | Harvard Dataverse | doi:10.7910/DVN/9ZLPFR | CC0 1.0 | no (needed only by `Code/panel_build/`; withdrawn from Dataverse in December 2026) |
 
 The panels are derived from the six LSMS-ISA surveys below. The World Bank Microdata Library asks users to cite each survey by its primary investigator, title, reference number, source and date of download; the Central Statistical Agency of Ethiopia's data user agreement also asks that copies of papers using the Ethiopia data go to the CSA and the World Bank LSMS team.
 
